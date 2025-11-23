@@ -1,0 +1,90 @@
+# 1 ) Задание
+# a = int(input("Введите начало диапозона: "))
+# b = int(input("Введите конец диапозона: "))
+# for i in range(a,b + 1):
+#     if i % 3 == 0 and i % 5 == 0:
+#         print("Fizz buzz")
+#     elif 1 % 3 == 0:
+#         print("fizz")
+#     elif 1 % 5 == 0:
+#         print("Buzz")
+
+
+
+# 2) Задание
+
+# a = int(input("Введите число "))
+# b = int(input("Введите степень "))
+# if a < 0: 
+#     print("ошибка")
+# print(a ** b)
+
+
+
+# 3) Задание
+
+# tariffs = {
+#     "МТС": {"МТС": 1.0, "Билайн": 1.5, "Мегафон": 2.0, "Теле2": 1.2},
+#     "Билайн": {"МТC": 1.5, "Билайн": 1.0, "Мегафон": 1.8, "Теле2": 1.3},
+#     "Мегафон": {"МТС": 2.0, "Билайн": 1.8, "Мегафон": 1.0, "Теле2": 1.4},
+#     "Теле2": {"МТС": 1.2, "Билайн": 1.3, "Мегафон": 1.4, "Теле2": 1.0}
+# }
+
+# base = float(input("Введите базовую стоимость разговора (руб.): "))
+
+# print("\nДоступные операторы:")
+# for operator in tariffs:
+#     print(f"- {operator}")
+
+# from_operator = input("\nВыберите оператора отправления: ").strip()
+# if from_operator not in tariffs:
+#         print("Ошибка: такого оператора нет!")
+# print("\nДоступные операторы:")
+# for operator in tariffs:
+#     print(f"- {operator}")
+#     to_operator = input("\nВыберите оператора назначения: ").strip()
+#     if to_operator not in tariffs:
+#         print("Ошибка: такого оператора нет!")
+#     try:
+#         tariff_multiplier = tariffs[from_operator][to_operator]
+#         total = base * tariff_multiplier
+#         print(f"\nИтоговая стоимость разговора: {total} руб.")
+#     except KeyError:
+#         print("Ошибка при расчете тарифа!")
+
+
+
+# 4) задание
+
+# def calculate_salary(sales):
+#     base_salary = 200
+#     if sales <= 500:
+#         return base_salary + sales * 0.03
+#     elif sales <= 1000:
+#         return base_salary + 500 * 0.03 + (sales - 500) * 0.05
+#     else:
+#         return base_salary + 500 * 0.03 + 500 * 0.05 + (sales - 1000) * 0.08
+
+
+# sales1 = float(input("Введите объем продаж первого менеджера: "))
+# sales2 = float(input("Введите объем продаж второго менеджера: "))
+# sales3 = float(input("Введите объем продаж третьего менеджера: "))
+
+
+# salary1 = calculate_salary(sales1)
+# salary2 = calculate_salary(sales2)
+# salary3 = calculate_salary(sales3)
+
+# max_sales = max(sales1, sales2, sales3)
+# if max_sales == sales1:
+#     salary1 += 200
+# elif max_sales == sales2:
+#     salary2 += 200
+# else:
+#     salary3 += 200
+
+# print("\nРезультаты:")
+# print(f"Менеджер 1: продажи = {sales1} $, зарплата = {salary1} $")
+# print(f"Менеджер 2: продажи = {sales2} $, зарплата = {salary2} $")
+# print(f"Менеджер 3: продажи = {sales3} $, зарплата = {salary3} $")
+# print(f"\nЛучший менеджер с продажами {max_sales} $ получил премию 200 $")
